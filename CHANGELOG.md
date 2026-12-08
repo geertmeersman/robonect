@@ -1,5 +1,18 @@
 # Changelog
 
+## [v5.3.2](https://github.com/geertmeersman/robonect/tree/v5.3.2) (2026-12-08)
+
+[Full Changelog](https://github.com/geertmeersman/robonect/compare/v5.3.1...v5.3.2)
+
+**Closed issues:**
+
+- Weather Break Infos in Lovalance Card not localized [\#449](https://github.com/geertmeersman/robonect/issues/449)
+
+**Merged pull requests:**
+
+- fix: replace deprecated UNDEFINED with Undefined from homeassistant.helpers.typing [\#452](https://github.com/geertmeersman/robonect/pull/452) ([geertmeersman](https://github.com/geertmeersman))
+- fix: remove unused label/icon props from stats array in \_updateDynamic [\#451](https://github.com/geertmeersman/robonect/pull/451) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v5.3.1](https://github.com/geertmeersman/robonect/tree/v5.3.1) (2026-11-21)
 
 [Full Changelog](https://github.com/geertmeersman/robonect/compare/v5.3.0...v5.3.1)
