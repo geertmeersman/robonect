@@ -31,7 +31,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPO: ${{ github.event.repository.name }}
         run: |
-          base=$(cat VERSION)
+          base=$(jq -r '.version' custom_components/$GITHUB_REPO/manifest.json)
           count=$(gh release list --json tagName,isPrerelease -q \
             '.[] | select(.isPrerelease == true) | .tagName' \
             | grep -c "^${base}\.beta" || true)
