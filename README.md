@@ -1,4 +1,4 @@
-<img src="https://github.com/geertmeersman/robonect/raw/main/images/brand/logo.png"
+<img src="https://github.com/geertmeersman/robonect/raw/main/custom_components/robonect/brand/logo.png"
      alt="Robonect"
      align="right"
      style="width: 200px;margin-right: 10px;" />
