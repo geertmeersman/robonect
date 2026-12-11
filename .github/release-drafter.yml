@@ -62,8 +62,9 @@ categories:
 change-template: '- $TITLE (#$NUMBER) @$AUTHOR'
 change-title-escapes: '\<*_&'
 template: |
-  [![maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
-  [![buyme_coffee](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
+  [![maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)[![GitHub stars](https://img.shields.io/github/stars/geertmeersman/robonect?style=for-the-badge&logo=github&label=Star%20this%20repo&color=blue)](https://github.com/geertmeersman/robonect)[![buyme_coffee](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
+
+  > ⭐ **Enjoying this project?** Give the repository a star on GitHub to help others discover it! *(and don't forget the Omer 🍺)*
 
   ## What's changed
 
