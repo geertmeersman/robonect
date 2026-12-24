@@ -59,7 +59,7 @@ categories:
   - type: pre-exclude
     when:
       label: skip-changelog
-change-template: '- $TITLE (#$NUMBER) @$AUTHOR'
+change-template: '- $CHANGE_TITLE (#$CHANGE_PR_NUMBER) @$CHANGE_PR_AUTHOR'
 change-title-escapes: '\<*_&'
 template: |
   [![maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)[![GitHub stars](https://img.shields.io/github/stars/geertmeersman/robonect?style=for-the-badge&logo=github&label=Star%20this%20repo&color=blue)](https://github.com/geertmeersman/robonect)[![buyme_coffee](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
